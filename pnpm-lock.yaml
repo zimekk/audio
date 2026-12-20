@@ -278,7 +278,7 @@ importers:
         version: 0.14.1
       sass-loader:
         specifier: ^17.0.0
-        version: 17.1.1(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.0)
+        version: 17.2.0(sass@2.1.0)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.0)
       style-loader:
         specifier: ^4.0.0
         version: 4.0.0(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.0)
@@ -480,7 +480,7 @@ importers:
         version: 2.1.0
       sass-loader:
         specifier: ^17.0.0
-        version: 17.1.1(sass@2.1.0)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.0)
+        version: 17.2.0(sass@2.1.0)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.0)
       serve:
         specifier: ^14.2.0
         version: 14.2.8(supports-color@8.1.1)
@@ -4080,12 +4080,12 @@ packages:
   sample-player@0.5.5:
     resolution: {integrity: sha512-VQ9pXPJ1m/eTH8QK6OQ8Dn/HSVToNyY9w9vnv+y/yjkJeRm87tJ/gBEm66jItfSLhKe6VG1DfX8+oT+Mg7QUpg==}
 
-  sass-loader@17.1.1:
-    resolution: {integrity: sha512-/0DqgO+5tTsXYdbnErt5XzPbRQqD+49brZ8+vKnzOTIRbrgPlPJGghGVFq6xgAjv9pf2TLHvLdrgEYYPEKGtGQ==}
+  sass-loader@17.2.0:
+    resolution: {integrity: sha512-GEelx0yU36eZQtl4dUPnS7aDswkC3OMyCok6RG5XFJNpDr5Pvs2RPGauxHCXwosClo82yQ0Yb74Cjx5LQnU4iA==}
     engines: {node: '>= 22.11.0'}
     peerDependencies:
       '@rspack/core': 0.x || ^1.0.0 || ^2.0.0-0
-      sass: ^1.3.0
+      sass: ^1.3.0 || ^2.0.0
       sass-embedded: '*'
       webpack: ^5.0.0
     peerDependenciesMeta:
@@ -9033,18 +9033,19 @@ snapshots:
       midimessage: 1.0.5
       note-parser: 1.1.0
 
-  sass-loader@17.1.1(sass@2.1.0)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.0):
+  sass-loader@17.2.0(sass@2.1.0)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.0):
     optionalDependencies:
       sass: 2.1.0
-      webpack: 5.114.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(uglify-js@2.8.29)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      webpack: 5.114.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(uglify-js@2.8.29)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     transitivePeerDependencies:
       - supports-color
       - webpack-cli
       - webpack-dev-server
 
-  sass-loader@17.1.1(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.0):
+  sass-loader@17.2.0(sass@2.1.0)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)(webpack@5.114.0):
     optionalDependencies:
-      webpack: 5.114.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@5.5.0)(uglify-js@2.8.29)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
+      sass: 2.1.0
+      webpack: 5.114.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.6)(supports-color@8.1.1)(uglify-js@2.8.29)(webpack-cli@7.3.3)(webpack-dev-server@6.4.1)
     transitivePeerDependencies:
       - supports-color
       - webpack-cli
