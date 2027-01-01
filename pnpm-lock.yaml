@@ -373,8 +373,8 @@ importers:
         specifier: ^0.0.7
         version: 0.0.7
       spotify-web-api-js:
-        specifier: ^1.5.2
-        version: 1.5.2
+        specifier: ^2.0.0
+        version: 2.0.0
       staffrender:
         specifier: ^1.2.4
         version: 1.2.4
@@ -4290,8 +4290,9 @@ packages:
     resolution: {integrity: sha512-lBua7BXerhLev7x2FWEdVUDGtCkHLK2+Bf1/sX9EyH/qVOJyCkLe2cs9DTDiX29GzytFFumOebqNZ856A+M+Vg==}
     engines: {node: '>=0.10.0'}
 
-  spotify-web-api-js@1.5.2:
-    resolution: {integrity: sha512-ie1gbg1wCabfobIkXTIBLUMyULS/hMCpF44Cdx2pAO0/+FrjhNSDjlDzcwCEDy+ZIo3Fscs+Gkg/GTeQ/ijo+Q==}
+  spotify-web-api-js@2.0.0:
+    resolution: {integrity: sha512-lFBXipLVQOGoY5ObhaoH9mglSgZGjSYbXUd4d43+34LUqQN1Pg9g0TgGL3B6pKyjtCpzxnEdO7fEyO1VcHG5QA==}
+    engines: {node: '>=18'}
 
   sprintf-js@1.0.3:
     resolution: {integrity: sha512-D9cPgkvLlV3t3IzL0D0YLvGA9Ahk4PcvVwUbN0dSGr1aP0Nrt4AEnTUbuGvquEC0mA64Gqt1fzirlRs5ibXx8g==}
@@ -9384,7 +9385,7 @@ snapshots:
 
   spectrogram@0.0.7: {}
 
-  spotify-web-api-js@1.5.2: {}
+  spotify-web-api-js@2.0.0: {}
 
   sprintf-js@1.0.3: {}
 
