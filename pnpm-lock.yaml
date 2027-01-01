@@ -269,7 +269,7 @@ importers:
         version: 6.2.0(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.4)
       nodemon:
         specifier: ^3.0.0
-        version: 3.1.14
+        version: 3.1.15
       react-hot-loader:
         specifier: ^4.13.1
         version: 4.13.1(react-dom@16.14.0(react@16.14.0))(react@16.14.0)
@@ -3623,8 +3623,8 @@ packages:
     resolution: {integrity: sha512-wRNIrw4DmVLKQlbgOMdkMx27Wrpzes2hh5Jtbi2bjPd+4wJstWIqP5A+lscnqbm0xxmT5Bpg8Lec5ItEBwx6BQ==}
     engines: {node: '>=18'}
 
-  nodemon@3.1.14:
-    resolution: {integrity: sha512-jakjZi93UtB3jHMWsXL68FXSAosbLfY0In5gtKq3niLSkrWznrVBzXFNOEMJUfc9+Ke7SHWoAZsiMkNP3vq6Jw==}
+  nodemon@3.1.15:
+    resolution: {integrity: sha512-hy/B4bG2p1SQCXtc6ORdtcyJ6ZjRNcT+9hA+81E880zSGb/NWBEdCDguhvN35UH2DWIEErftboFQpVw9Q9AbYw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -8484,12 +8484,12 @@ snapshots:
 
   node-releases@2.0.51: {}
 
-  nodemon@3.1.14:
+  nodemon@3.1.15:
     dependencies:
       chokidar: 3.6.0
       debug: 4.4.3(supports-color@5.5.0)
       ignore-by-default: 1.0.1
-      minimatch: 10.2.6
+      minimatch: 11.0.28
       pstree.remy: 1.1.8
       semver: 7.8.5
       simple-update-notifier: 2.0.0
